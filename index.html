@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Mahder Worku Kebede - Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<style>
+  body, h1, h2, h3, h4, h5, h6 {font-family: "Montserrat", sans-serif}
+  html { scroll-behavior: smooth; }
+  .w3-sidebar {width: 120px; background: #13294B; color: white;}
+  #main {margin-left: 120px}
+  @media only screen and (max-width: 600px) {#main {margin-left: 0}}
+  .custom-accent { 
+      border-left: 4px solid #7BAFD4; 
+      padding-left: 10px; 
+  }
+  .contact-btn:hover {
+      background-color: #7BAFD4 !important;
+      color: white !important;
+  }
+</style>
+</head>
+
+<body style="background-color: #D3D3D3;">
+
+<nav class="w3-sidebar w3-bar-block w3-small w3-hide-small w3-center">
+  <a href="index.html" class="w3-bar-item w3-button w3-padding-large w3-black">
+    <i class="fa fa-home w3-xxlarge"></i>
+    <p>HOME</p>
+  </a>
+  <a href="aboutme.html" class="w3-bar-item w3-button w3-padding-large w3-hover-black w3-text-white">
+    <i class="fa fa-user w3-xxlarge"></i>
+    <p>ABOUT ME</p>
+  </a>
+  <a href="classes.html" class="w3-bar-item w3-button w3-padding-large w3-hover-black w3-text-white">
+    <i class="fa fa-book w3-xxlarge"></i>
+    <p>CLASSES</p>
+  </a>
+  <a href="interests.html" class="w3-bar-item w3-button w3-padding-large w3-hover-black w3-text-white">
+    <i class="fa fa-star w3-xxlarge"></i>
+    <p>INTERESTS</p>
+  </a>
+</nav>
+
+<div class="w3-top w3-hide-large w3-hide-medium">
+  <div class="w3-bar w3-black w3-opacity w3-hover-opacity-off w3-center w3-small">
+    <a href="index.html" class="w3-bar-item w3-button" style="width:25% !important">HOME</a>
+    <a href="aboutme.html" class="w3-bar-item w3-button" style="width:25% !important">ABOUT</a>
+    <a href="classes.html" class="w3-bar-item w3-button" style="width:25% !important">CLASSES</a>
+    <a href="interests.html" class="w3-bar-item w3-button" style="width:25% !important">INTERESTS</a>
+  </div>
+</div>
+
+<div class="w3-padding-large" id="main">
+
+  <header class="w3-container w3-padding-64 w3-center" style="background-color: #13294B;"> 
+    <h1 class="w3-jumbo" style="color: #7BAFD4;">Mahder Worku Kebede</h1>
+    <p class="custom-accent w3-large" style="color: white;">Information Science | UNC Chapel Hill</p>
+    <a href="#contact-me" class="w3-button w3-light-grey w3-round-large w3-margin-top contact-btn" style="font-weight: bold; text-decoration: none; padding: 12px 24px;">
+        <i class="fa fa-envelope"></i> Get In Touch
+    </a>
+  </header>
+
+  <div class="w3-content w3-justify w3-text-black w3-padding-32">
+    <h2 style="color: black;">Welcome</h2>
+    <hr style="width:200px; border: 1px solid black;">
+    <p>Welcome to my INLS 161 web portfolio. Navigate using the sidebar to explore my background, view my current semester schedule, and learn more about my interests.</p>
+  </div>
+  
+  <div class="w3-content w3-center w3-padding-32">
+    <img src="oldwell.jpg" alt="UNC Old Well" class="w3-image" width="600" height="600" style="max-width:100%; height:auto; border-radius: 8px;">
+  </div>
+
+  <div id="contact-me" class="w3-content w3-padding-64">
+    <h2 style="color: #13294B;">Contact Me</h2>
+    <hr style="width:200px; border: 1px solid black;">
+    <div class="w3-container w3-card w3-black w3-round-large w3-padding-32">
+      <p class="w3-xlarge" style="color: white;">
+        <i class="fa fa-envelope w3-text-white" style="margin-right: 15px;"></i>
+        Email: <span id="email-link"></span>
+      </p>
+      <p class="w3-medium w3-text-light-grey">Please feel free to reach out regarding my Information Science projects or academic interests.</p>
+    </div>
+  </div>
+
+  <footer class="w3-content w3-padding-64 w3-text-black w3-xlarge w3-center">
+    <p class="w3-medium">Last updated on: <span id="lastUpdated" style="color:black;"></span></p>
+    <p class="w3-medium">
+      <a href="https://validator.w3.org/check?uri=referer" target="_blank" style="color: black; text-decoration: underline;">
+        Validate HTML (Server-Side Tool)
+      </a>
+    </p>
+    <p class="w3-medium">Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank" class="w3-hover-text-green">w3.css</a></p>
+  </footer>
+
+</div>
+
+<script>
+  document.getElementById("lastUpdated").innerHTML = document.lastModified;
+  
+  var user = "mahderwk"; 
+  var domain = "ad.unc.edu";
+  var element = document.getElementById("email-link");
+  element.innerHTML = '<a href="mailto:' + user + '@' + domain + '" style="color: white; font-weight: bold; text-decoration: underline;">' + user + '@' + domain + '</a>';
+</script>
+
+</body>
+</html>

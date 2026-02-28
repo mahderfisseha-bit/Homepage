@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Mahder Worku Kebede - Interests</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<style>
+  body, h1, h2, h3, h4, h5, h6 {font-family: "Montserrat", sans-serif}
+  /* Deep Navy Sidebar */
+  .w3-sidebar {width: 120px; background: #13294B; color: white;}
+  #main {margin-left: 120px}
+  @media only screen and (max-width: 600px) {#main {margin-left: 0}}
+  .custom-accent { border-left: 4px solid #7BAFD4; padding-left: 10px; }
+
+  /* Custom Grey Background and Black Text Styles */
+  body { background-color: #D3D3D3 !important; color: black !important; }
+  .black-text { color: black !important; }
+  .black-line { border-bottom: 1px solid black !important; }
+</style>
+</head>
+
+<body>
+
+<nav class="w3-sidebar w3-bar-block w3-small w3-hide-small w3-center">
+  <a href="index.html" class="w3-bar-item w3-button w3-padding-large w3-hover-black w3-text-white">
+    <i class="fa fa-home w3-xxlarge"></i>
+    <p>HOME</p>
+  </a>
+  <a href="aboutme.html" class="w3-bar-item w3-button w3-padding-large w3-hover-black w3-text-white">
+    <i class="fa fa-user w3-xxlarge"></i>
+    <p>ABOUT ME</p>
+  </a>
+  <a href="classes.html" class="w3-bar-item w3-button w3-padding-large w3-hover-black w3-text-white">
+    <i class="fa fa-book w3-xxlarge"></i>
+    <p>CLASSES</p>
+  </a>
+  <a href="interests.html" class="w3-bar-item w3-button w3-padding-large w3-black">
+    <i class="fa fa-star w3-xxlarge"></i>
+    <p>INTERESTS</p>
+  </a>
+</nav>
+
+<div class="w3-padding-large" id="main">
+
+  <header class="w3-container w3-padding-32 w3-center" style="background-color: #13294B;"> 
+    <h1 class="w3-jumbo" style="color: #7BAFD4;">Mahder Worku Kebede</h1>
+    <p class="custom-accent w3-large" style="color: white;">Passions & Interests</p>
+  </header>
+
+  <div class="w3-content w3-justify w3-padding-32 black-text">
+    <h2 class="black-text">My Passions</h2>
+    <p>Outside of my formal coursework, I spend my time diving into the following areas:</p>
+    <ul class="w3-ul">
+        <li class="black-line"><b>Information Science:</b> Studying the intersection of humans and technology.</li>
+        <li class="black-line"><b>AI Literacy:</b> Analyzing the ethical impact of AI on our daily lives.</li>
+        <li class="black-line"><b>Web Development:</b> Mastering the art of hard-coding with HTML and CSS.</li>
+        <li class="black-line"><b>Hobbies:</b> Staying active at the gym, playing soccer, and gaming.</li>
+    </ul>
+
+    <h2 class="w3-padding-16 black-text">Top 10 Movies I've Watched Recently</h2>
+    <p>Here is an ordered list of my current cinematic favorites:</p>
+
+    <ol class="w3-large" style="padding-left: 20px; color: black;">
+      <li class="black-line" style="padding: 12px 10px; list-style-position: inside;">Interstellar</li>
+      <li class="black-line" style="padding: 12px 10px; list-style-position: inside;">The Social Network</li>
+      <li class="black-line" style="padding: 12px 10px; list-style-position: inside;">One Battle After Another</li>
+      <li class="black-line" style="padding: 12px 10px; list-style-position: inside;">Blade Runner 2049</li>
+      <li class="black-line" style="padding: 12px 10px; list-style-position: inside;">Avatar: Fire and Ash</li>
+      <li class="black-line" style="padding: 12px 10px; list-style-position: inside;">The Dark Knight</li>
+      <li class="black-line" style="padding: 12px 10px; list-style-position: inside;">Inception</li>
+      <li class="black-line" style="padding: 12px 10px; list-style-position: inside;">Marty Supreme</li>
+      <li class="black-line" style="padding: 12px 10px; list-style-position: inside;">Dune: Part Two</li>
+      <li class="black-line" style="padding: 12px 10px; list-style-position: inside;">The Matrix</li>
+    </ol>
+  </div>
+  
+  <footer class="w3-content w3-padding-64 w3-text-black w3-xlarge w3-center">
+    <p class="w3-medium">Last updated on: <span id="lastUpdated" style="color:black;"></span></p>
+    <p class="w3-medium">
+      <a href="https://validator.w3.org/check?uri=referer" target="_blank" style="color: black; text-decoration: underline;">
+        Validate HTML (Server-Side Tool)
+      </a>
+    </p>
+    <p class="w3-medium">Powered by <a href="https://www.w3schools.com/w3css/default.asp" target="_blank" class="w3-hover-text-green">w3.css</a></p>
+  </footer>
+
+</div>
+
+<script>
+  document.getElementById("lastUpdated").innerHTML = document.lastModified;
+</script>
+
+</body>
+</html>
